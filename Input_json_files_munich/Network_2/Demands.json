@@ -1,0 +1,3938 @@
+{
+     "Hans-Denzinger-Stra\u00dfe 23": {
+          "coordinates": [
+               48.180427,
+               11.579769
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Landsberger Stra\u00dfe 338": {
+          "coordinates": [
+               48.143988,
+               11.495054
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Bruno-Walter-Ring 24": {
+          "coordinates": [
+               48.161787,
+               11.642233
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "G\u00f6rresstra\u00dfe 45": {
+          "coordinates": [
+               48.155906,
+               11.560719
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Hansastra\u00dfe 86": {
+          "coordinates": [
+               48.128226,
+               11.53358
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Windr\u00f6schenstra\u00dfe 4": {
+          "coordinates": [
+               48.193876,
+               11.529579
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Ollenhauerstra\u00dfe 6": {
+          "coordinates": [
+               48.100049,
+               11.644129
+          ],
+          "volume": "l",
+          "dueDate": "medium"
+     },
+     "Mommsenstra\u00dfe 6": {
+          "coordinates": [
+               48.164097,
+               11.599885
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Karl-Schmid-Stra\u00dfe 14": {
+          "coordinates": [
+               48.133585,
+               11.667819
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Mariahilfplatz 11": {
+          "coordinates": [
+               48.125715,
+               11.584496
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Irmgardstra\u00dfe 32": {
+          "coordinates": [
+               48.076143,
+               11.530074
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "St\u00e4blistra\u00dfe 16": {
+          "coordinates": [
+               48.08833,
+               11.504627
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Wolfskehlstra\u00dfe 8": {
+          "coordinates": [
+               48.140961,
+               11.625575
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "Els\u00e4sser Stra\u00dfe 22": {
+          "coordinates": [
+               48.131008,
+               11.604476
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Feichtstra\u00dfe 10": {
+          "coordinates": [
+               48.114789,
+               11.638306
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Kirschstra\u00dfe 24": {
+          "coordinates": [
+               48.184997,
+               11.466039
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Toni-Pf\u00fclf-Stra\u00dfe 16": {
+          "coordinates": [
+               48.199525,
+               11.529475
+          ],
+          "volume": "l",
+          "dueDate": "medium"
+     },
+     "Zentrall\u00e4ndstra\u00dfe 36": {
+          "coordinates": [
+               48.093579,
+               11.544459
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Schulstra\u00dfe 40": {
+          "coordinates": [
+               48.148706,
+               11.535319
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Pistorinistra\u00dfe 30": {
+          "coordinates": [
+               48.109534,
+               11.565538
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Kiefersfeldener Stra\u00dfe 9": {
+          "coordinates": [
+               48.117366,
+               11.530126
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Sterzingerstra\u00dfe 4": {
+          "coordinates": [
+               48.106942,
+               11.563771
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Winterthurer Stra\u00dfe 3": {
+          "coordinates": [
+               48.096044,
+               11.495705
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Knappertsbuschstra\u00dfe 43": {
+          "coordinates": [
+               48.162344,
+               11.638612
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Sophie-Stehle-Stra\u00dfe 2": {
+          "coordinates": [
+               48.154729,
+               11.521655
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "L\u00f6wenzahnweg 23": {
+          "coordinates": [
+               48.193977,
+               11.54218
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Sabine-Schmitt-Stra\u00dfe 12": {
+          "coordinates": [
+               48.093061,
+               11.565819
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Urbanstra\u00dfe 20": {
+          "coordinates": [
+               48.110804,
+               11.551242
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "K\u00f6nigsdorfer Stra\u00dfe 11": {
+          "coordinates": [
+               48.117301,
+               11.552544
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Sparkassenstra\u00dfe 12": {
+          "coordinates": [
+               48.138418,
+               11.579053
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Goteboldstra\u00dfe 215": {
+          "coordinates": [
+               48.193903,
+               11.421428
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "K\u00f6niggr\u00e4tzer Stra\u00dfe 4": {
+          "coordinates": [
+               48.077307,
+               11.489267
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Hermine-von-Parish-Stra\u00dfe 80": {
+          "coordinates": [
+               48.150984,
+               11.481115
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Albrecht-D\u00fcrer-Stra\u00dfe 9": {
+          "coordinates": [
+               48.109031,
+               11.567786
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Sankt-Ingbert-Stra\u00dfe 18": {
+          "coordinates": [
+               48.11614,
+               11.5986
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Josephinenstra\u00dfe 19": {
+          "coordinates": [
+               48.082474,
+               11.532765
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Luise-Kiesselbach-Platz 11": {
+          "coordinates": [
+               48.112502,
+               11.51907
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Bertha-Kipfm\u00fcller-Stra\u00dfe 60": {
+          "coordinates": [
+               48.132735,
+               11.420088
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Rosental 10": {
+          "coordinates": [
+               48.135371,
+               11.574227
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Perhamerstra\u00dfe 4": {
+          "coordinates": [
+               48.141694,
+               11.50212
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Frankfurter Ring 160": {
+          "coordinates": [
+               48.187715,
+               11.588918
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "Steinseestra\u00dfe 14": {
+          "coordinates": [
+               48.117864,
+               11.622348
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Friedrich-Zahn-Stra\u00dfe 15c": {
+          "coordinates": [
+               48.181042,
+               11.468153
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Joseph-Seifried-Stra\u00dfe 23": {
+          "coordinates": [
+               48.197243,
+               11.532992
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Ludwigstra\u00dfe 23": {
+          "coordinates": [
+               48.147731,
+               11.579978
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Trivastra\u00dfe 11": {
+          "coordinates": [
+               48.160953,
+               11.542051
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Lahntalstra\u00dfe 4": {
+          "coordinates": [
+               48.192996,
+               11.527232
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Olof-Palme-Stra\u00dfe 9": {
+          "coordinates": [
+               48.137722,
+               11.689947
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Franz-Pr\u00fcller-Stra\u00dfe 4": {
+          "coordinates": [
+               48.128101,
+               11.58596
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Desingweg 9": {
+          "coordinates": [
+               48.139166,
+               11.508012
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Untere Feldstra\u00dfe 2": {
+          "coordinates": [
+               48.136808,
+               11.596931
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Rudolf-Zorn-Stra\u00dfe 33-35": {
+          "coordinates": [
+               48.090746,
+               11.640543
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Orleansstra\u00dfe 11a": {
+          "coordinates": [
+               48.124676,
+               11.598394
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "K\u00f6lner Platz 1": {
+          "coordinates": [
+               48.173072,
+               11.579009
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Spengelplatz 5": {
+          "coordinates": [
+               48.202503,
+               11.582433
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Im Stocket 25": {
+          "coordinates": [
+               48.184304,
+               11.423427
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Am Neubruch 33": {
+          "coordinates": [
+               48.191415,
+               11.490873
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "G\u00e4rtnerstra\u00dfe 60": {
+          "coordinates": [
+               48.17772,
+               11.530741
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Burgstra\u00dfe 8": {
+          "coordinates": [
+               48.137719,
+               11.577747
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "F\u00fcrstenbergstra\u00dfe 24": {
+          "coordinates": [
+               48.174202,
+               11.562224
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Krumbadstra\u00dfe 12": {
+          "coordinates": [
+               48.121913,
+               11.625486
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Ottostra\u00dfe 17": {
+          "coordinates": [
+               48.142986,
+               11.571214
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "G\u00fcnderodestra\u00dfe 9": {
+          "coordinates": [
+               48.103827,
+               11.667713
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Waldeckstra\u00dfe 13": {
+          "coordinates": [
+               48.115526,
+               11.574063
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Denninger Stra\u00dfe 154": {
+          "coordinates": [
+               48.14624,
+               11.63056
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Lohstra\u00dfe 56": {
+          "coordinates": [
+               48.113388,
+               11.573991
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Rue\u00dfstra\u00dfe 58": {
+          "coordinates": [
+               48.185606,
+               11.481925
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Einsteinstra\u00dfe 130": {
+          "coordinates": [
+               48.136708,
+               11.61394
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Eggenfeldener Stra\u00dfe 87": {
+          "coordinates": [
+               48.140233,
+               11.638236
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Dietrichstra\u00dfe 3": {
+          "coordinates": [
+               48.168996,
+               11.533192
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Zenettistra\u00dfe 11": {
+          "coordinates": [
+               48.122799,
+               11.556951
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Barer Stra\u00dfe 40": {
+          "coordinates": [
+               48.147866,
+               11.571224
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Herrnstra\u00dfe 30": {
+          "coordinates": [
+               48.136025,
+               11.582877
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Ankoglstra\u00dfe 8": {
+          "coordinates": [
+               48.109842,
+               11.665254
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Irmgardstra\u00dfe 48": {
+          "coordinates": [
+               48.075513,
+               11.53077
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Washingtonstra\u00dfe 19": {
+          "coordinates": [
+               48.152644,
+               11.520148
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Arnulfstra\u00dfe 59": {
+          "coordinates": [
+               48.145898,
+               11.537313
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Peslm\u00fcllerstra\u00dfe 23": {
+          "coordinates": [
+               48.142308,
+               11.444292
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Elsenheimerstra\u00dfe 59": {
+          "coordinates": [
+               48.13662,
+               11.524035
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Aidenbachstra\u00dfe 125": {
+          "coordinates": [
+               48.089983,
+               11.521316
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "L\u00e4ndstra\u00dfe 5": {
+          "coordinates": [
+               48.133803,
+               11.585928
+          ],
+          "volume": "l",
+          "dueDate": "medium"
+     },
+     "Fischer-von-Erlach-Stra\u00dfe 25": {
+          "coordinates": [
+               48.138454,
+               11.47985
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Scharfreiterplatz 40": {
+          "coordinates": [
+               48.103245,
+               11.594132
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Daxenbergerstra\u00dfe 5": {
+          "coordinates": [
+               48.118573,
+               11.534807
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Osterangerstra\u00dfe 68": {
+          "coordinates": [
+               48.183946,
+               11.418408
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Dachauer Stra\u00dfe 349": {
+          "coordinates": [
+               48.174165,
+               11.52436
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Krautheimstra\u00dfe 40": {
+          "coordinates": [
+               48.180741,
+               11.473015
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Eichenauer Stra\u00dfe 204": {
+          "coordinates": [
+               48.168375,
+               11.37602
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Buchfinkenweg 3": {
+          "coordinates": [
+               48.206476,
+               11.584537
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Staufener Stra\u00dfe 3a": {
+          "coordinates": [
+               48.157194,
+               11.430826
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "F\u00fchrichstra\u00dfe 16": {
+          "coordinates": [
+               48.11872,
+               11.613932
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "Ingolst\u00e4dter Stra\u00dfe 172": {
+          "coordinates": [
+               48.204527,
+               11.586984
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Josef-Zintl-Stra\u00dfe 7c": {
+          "coordinates": [
+               48.211836,
+               11.531121
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Hochmuttinger Stra\u00dfe 7": {
+          "coordinates": [
+               48.218123,
+               11.534223
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Karl-Marx-Ring 63": {
+          "coordinates": [
+               48.105986,
+               11.659251
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Baubergerstra\u00dfe 23": {
+          "coordinates": [
+               48.179017,
+               11.508785
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Samoastra\u00dfe 22a": {
+          "coordinates": [
+               48.109823,
+               11.703182
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Bayerstra\u00dfe 85": {
+          "coordinates": [
+               48.13858,
+               11.552445
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Kastanienstra\u00dfe 4": {
+          "coordinates": [
+               48.102014,
+               11.579966
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Lilienthalallee 29": {
+          "coordinates": [
+               48.194511,
+               11.608586
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Galopperstra\u00dfe 8": {
+          "coordinates": [
+               48.14274,
+               11.678743
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Lerchenauer Stra\u00dfe 207": {
+          "coordinates": [
+               48.198213,
+               11.544719
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Sammy-Drechsel-Stra\u00dfe 35": {
+          "coordinates": [
+               48.10116,
+               11.623828
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Kiliansplatz 4": {
+          "coordinates": [
+               48.135532,
+               11.535378
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Hans-Gr\u00e4ssel-Weg 21": {
+          "coordinates": [
+               48.113114,
+               11.495962
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Gustav-Schiefer-Stra\u00dfe 11": {
+          "coordinates": [
+               48.198358,
+               11.530933
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "G\u00e4rtnerstra\u00dfe 10": {
+          "coordinates": [
+               48.178091,
+               11.522929
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Ohmstra\u00dfe 15": {
+          "coordinates": [
+               48.15353,
+               11.586603
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Nibelungenstra\u00dfe 6": {
+          "coordinates": [
+               48.153324,
+               11.529678
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Pagodenburgstra\u00dfe 18": {
+          "coordinates": [
+               48.162423,
+               11.486894
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Agnes-Bernauer-Stra\u00dfe 105": {
+          "coordinates": [
+               48.139244,
+               11.497544
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Eisgruberstra\u00dfe 13": {
+          "coordinates": [
+               48.1301,
+               11.664896
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "An der Sch\u00e4ferwiese 5": {
+          "coordinates": [
+               48.159005,
+               11.443225
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Albrechtstra\u00dfe 2": {
+          "coordinates": [
+               48.151304,
+               11.544915
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Romanstra\u00dfe 33": {
+          "coordinates": [
+               48.15594,
+               11.518645
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Endelhauserstra\u00dfe 23": {
+          "coordinates": [
+               48.129658,
+               11.509687
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "Max-Bruch-Stra\u00dfe 12": {
+          "coordinates": [
+               48.207373,
+               11.602659
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Lebermoosweg 35": {
+          "coordinates": [
+               48.169604,
+               11.672541
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "In der Heuluss 3": {
+          "coordinates": [
+               48.107361,
+               11.701216
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Hansastra\u00dfe 98": {
+          "coordinates": [
+               48.127288,
+               11.534332
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Siebenbrunner Stra\u00dfe 6": {
+          "coordinates": [
+               48.098904,
+               11.559521
+          ],
+          "volume": "l",
+          "dueDate": "medium"
+     },
+     "Zuccalistra\u00dfe 21": {
+          "coordinates": [
+               48.154196,
+               11.501816
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Kreuzeckstra\u00dfe 5": {
+          "coordinates": [
+               48.125811,
+               11.512068
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Ernst-von-Romberg-Stra\u00dfe 7": {
+          "coordinates": [
+               48.176555,
+               11.485464
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Holzkirchner Stra\u00dfe 3": {
+          "coordinates": [
+               48.075448,
+               11.545528
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Auflegerstra\u00dfe 24": {
+          "coordinates": [
+               48.113858,
+               11.623978
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Nibelungenstra\u00dfe 4": {
+          "coordinates": [
+               48.153474,
+               11.530365
+          ],
+          "volume": "l",
+          "dueDate": "medium"
+     },
+     "Buschingstra\u00dfe 13": {
+          "coordinates": [
+               48.143436,
+               11.61683
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Zamilastra\u00dfe 25": {
+          "coordinates": [
+               48.136395,
+               11.641846
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Tagetesstra\u00dfe 6": {
+          "coordinates": [
+               48.203228,
+               11.544309
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Mondscheinweg 5": {
+          "coordinates": [
+               48.190354,
+               11.493613
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Diakon-Kerolt-Weg 9": {
+          "coordinates": [
+               48.111058,
+               11.619259
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Pienzenauerstra\u00dfe 33": {
+          "coordinates": [
+               48.154675,
+               11.606357
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "M\u00fchlangerstra\u00dfe 48": {
+          "coordinates": [
+               48.174584,
+               11.44841
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "A\u00dflinger Stra\u00dfe 7": {
+          "coordinates": [
+               48.123518,
+               11.614655
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Brunnerstra\u00dfe 35": {
+          "coordinates": [
+               48.172243,
+               11.567545
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Steinheilstra\u00dfe 3a": {
+          "coordinates": [
+               48.148978,
+               11.564928
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Max-Friedlaender-Bogen 9": {
+          "coordinates": [
+               48.140688,
+               11.544473
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Sch\u00f6nfeldstra\u00dfe 6": {
+          "coordinates": [
+               48.145963,
+               11.579727
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Den-Haag-Stra\u00dfe 6": {
+          "coordinates": [
+               48.130777,
+               11.687024
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Ernst-Platz-Stra\u00dfe 73": {
+          "coordinates": [
+               48.176972,
+               11.509082
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Peter-Henlein-Stra\u00dfe 2": {
+          "coordinates": [
+               48.107588,
+               11.602588
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Rosa-Bavarese-Stra\u00dfe 23": {
+          "coordinates": [
+               48.145974,
+               11.50207
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "T\u00fcrkenstra\u00dfe 101": {
+          "coordinates": [
+               48.154214,
+               11.578521
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Poetenwinkel 3": {
+          "coordinates": [
+               48.141966,
+               11.472098
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Kreillerstra\u00dfe 107": {
+          "coordinates": [
+               48.125853,
+               11.646821
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Lincolnstra\u00dfe 44": {
+          "coordinates": [
+               48.095273,
+               11.593488
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Putzbrunner Stra\u00dfe 193": {
+          "coordinates": [
+               48.091627,
+               11.662507
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Mittlere-Isar-Stra\u00dfe 1": {
+          "coordinates": [
+               48.169253,
+               11.619938
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Hofbrunnstra\u00dfe 15b": {
+          "coordinates": [
+               48.081043,
+               11.522743
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Neumarkter Stra\u00dfe 19": {
+          "coordinates": [
+               48.133636,
+               11.61931
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Gr\u00e4felfinger Stra\u00dfe 153a": {
+          "coordinates": [
+               48.117718,
+               11.470612
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Ainmillerstra\u00dfe 29a": {
+          "coordinates": [
+               48.15892,
+               11.578572
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Barbarossastra\u00dfe 19": {
+          "coordinates": [
+               48.139868,
+               11.620384
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Messerschmittstra\u00dfe 4": {
+          "coordinates": [
+               48.179842,
+               11.532362
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "H\u00e4berlstra\u00dfe 11": {
+          "coordinates": [
+               48.12804,
+               11.558541
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Feldmochinger Stra\u00dfe 344": {
+          "coordinates": [
+               48.209649,
+               11.528761
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Bleyerstra\u00dfe 4": {
+          "coordinates": [
+               48.1105,
+               11.545458
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Aubing-Ost-Stra\u00dfe 91a": {
+          "coordinates": [
+               48.157887,
+               11.432346
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Seidlstra\u00dfe 20": {
+          "coordinates": [
+               48.14464,
+               11.557692
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Kreillerstra\u00dfe 56": {
+          "coordinates": [
+               48.125975,
+               11.638873
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Ludwigsfelder Stra\u00dfe 168": {
+          "coordinates": [
+               48.196151,
+               11.485893
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Allacher Stra\u00dfe 213a": {
+          "coordinates": [
+               48.18059,
+               11.479844
+          ],
+          "volume": "l",
+          "dueDate": "medium"
+     },
+     "Dietramszeller Platz 7": {
+          "coordinates": [
+               48.109076,
+               11.547742
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Gy\u00dflingstra\u00dfe 78": {
+          "coordinates": [
+               48.166562,
+               11.61041
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Waldstra\u00dfe 24": {
+          "coordinates": [
+               48.120414,
+               11.648113
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Perchtinger Stra\u00dfe 10": {
+          "coordinates": [
+               48.096128,
+               11.510431
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Byecherstra\u00dfe 19": {
+          "coordinates": [
+               48.131515,
+               11.487826
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "M\u00e4lzereistra\u00dfe 31": {
+          "coordinates": [
+               48.176386,
+               11.42907
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Triebstra\u00dfe 24": {
+          "coordinates": [
+               48.187099,
+               11.532333
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Siegesstra\u00dfe 4": {
+          "coordinates": [
+               48.159205,
+               11.587178
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Eduard-Schmid-Stra\u00dfe 22": {
+          "coordinates": [
+               48.124937,
+               11.576185
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Vollmannstra\u00dfe 25b": {
+          "coordinates": [
+               48.149465,
+               11.627541
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Eberlestra\u00dfe 25": {
+          "coordinates": [
+               48.075181,
+               11.507028
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Frankfurter Ring 206": {
+          "coordinates": [
+               48.186799,
+               11.601485
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Bergsonstra\u00dfe 13a": {
+          "coordinates": [
+               48.165142,
+               11.453525
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Adalbertstra\u00dfe 96": {
+          "coordinates": [
+               48.154467,
+               11.570707
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Schlottwiesenweg 26": {
+          "coordinates": [
+               48.226486,
+               11.51675
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Barellistra\u00dfe 10": {
+          "coordinates": [
+               48.163172,
+               11.510828
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Osterwaldstra\u00dfe 115": {
+          "coordinates": [
+               48.173996,
+               11.60661
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Wilhelm-D\u00fcll-Stra\u00dfe 33": {
+          "coordinates": [
+               48.164269,
+               11.526115
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Glei\u00dfm\u00fcllerstra\u00dfe 9": {
+          "coordinates": [
+               48.175451,
+               11.510806
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Rathenaustra\u00dfe 50": {
+          "coordinates": [
+               48.201217,
+               11.576033
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Salzmannstra\u00dfe 2": {
+          "coordinates": [
+               48.083198,
+               11.667071
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Milbertshofener Stra\u00dfe 12": {
+          "coordinates": [
+               48.184513,
+               11.568374
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Ellingerweg 76": {
+          "coordinates": [
+               48.127695,
+               11.639414
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Anzlgutstra\u00dfe 31": {
+          "coordinates": [
+               48.112063,
+               11.626256
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Blutenburgstra\u00dfe 100c": {
+          "coordinates": [
+               48.150056,
+               11.539236
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Parkstra\u00dfe 6": {
+          "coordinates": [
+               48.137354,
+               11.543581
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Adams-Lehmann-Stra\u00dfe 111": {
+          "coordinates": [
+               48.163507,
+               11.557657
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "Marianne-Plehn-Stra\u00dfe 21, 23, 25": {
+          "coordinates": [
+               48.118719,
+               11.656448
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Lothringer Stra\u00dfe 30": {
+          "coordinates": [
+               48.126314,
+               11.599453
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Haffstra\u00dfe 182": {
+          "coordinates": [
+               48.119035,
+               11.665205
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Arcisstra\u00dfe 21": {
+          "coordinates": [
+               48.147444,
+               11.567575
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Hansastra\u00dfe 108": {
+          "coordinates": [
+               48.125145,
+               11.535755
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Maria-Theresia-Stra\u00dfe 28": {
+          "coordinates": [
+               48.145321,
+               11.599205
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Boris-Blacher-Stra\u00dfe 3": {
+          "coordinates": [
+               48.211882,
+               11.602542
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Fl\u00f6\u00dfergasse 4a": {
+          "coordinates": [
+               48.10533,
+               11.536997
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Bunzlauer Platz 1": {
+          "coordinates": [
+               48.179725,
+               11.507262
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Neumarkter Stra\u00dfe 26": {
+          "coordinates": [
+               48.13266,
+               11.621378
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Keyserlingstra\u00dfe 25": {
+          "coordinates": [
+               48.16033,
+               11.450371
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Klugstra\u00dfe 138": {
+          "coordinates": [
+               48.164226,
+               11.530943
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Hofgartenstra\u00dfe 8": {
+          "coordinates": [
+               48.14119,
+               11.582709
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Weihenstephaner Stra\u00dfe 32": {
+          "coordinates": [
+               48.131455,
+               11.623822
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Elly-Staegmeyr-Stra\u00dfe 14": {
+          "coordinates": [
+               48.185742,
+               11.469312
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Hochmuttinger Stra\u00dfe 40": {
+          "coordinates": [
+               48.221018,
+               11.540103
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "Feldbergstra\u00dfe 100": {
+          "coordinates": [
+               48.119199,
+               11.670984
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Sieboldstra\u00dfe 9": {
+          "coordinates": [
+               48.125641,
+               11.592786
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Hiltenspergerstra\u00dfe 7": {
+          "coordinates": [
+               48.156036,
+               11.56548
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Bothestra\u00dfe 13": {
+          "coordinates": [
+               48.134898,
+               11.613901
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Pappelallee 39a": {
+          "coordinates": [
+               48.203688,
+               11.512924
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Klingerstra\u00dfe 27": {
+          "coordinates": [
+               48.113701,
+               11.527098
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Lazarettstra\u00dfe 4": {
+          "coordinates": [
+               48.150694,
+               11.545271
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Sankt Emmeram 51": {
+          "coordinates": [
+               48.17659,
+               11.629183
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Kriegerheimstra\u00dfe 6": {
+          "coordinates": [
+               48.111218,
+               11.493736
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Puppenweg 32": {
+          "coordinates": [
+               48.080909,
+               11.681737
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Christrosenweg 5": {
+          "coordinates": [
+               48.112906,
+               11.480886
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Fehwiesenstra\u00dfe 58": {
+          "coordinates": [
+               48.127144,
+               11.623154
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Walther-Mei\u00dfner-Stra\u00dfe 6": {
+          "coordinates": [
+               48.109927,
+               11.531714
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Haldenbergerstra\u00dfe 5": {
+          "coordinates": [
+               48.176589,
+               11.49507
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Horwitzstra\u00dfe 2": {
+          "coordinates": [
+               48.093381,
+               11.640365
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Birth\u00e4lmer Stra\u00dfe 7": {
+          "coordinates": [
+               48.128337,
+               11.660722
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Schwablhofstra\u00dfe 6": {
+          "coordinates": [
+               48.118362,
+               11.686343
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Schulenburgstra\u00dfe 1": {
+          "coordinates": [
+               48.104234,
+               11.530591
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Wikingerstra\u00dfe 1": {
+          "coordinates": [
+               48.094062,
+               11.596625
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Oettingenstra\u00dfe 56": {
+          "coordinates": [
+               48.148011,
+               11.59371
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Hechtseestra\u00dfe 16": {
+          "coordinates": [
+               48.116012,
+               11.622533
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Dachauer Stra\u00dfe 128": {
+          "coordinates": [
+               48.165838,
+               11.539996
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Pelkovenstra\u00dfe 143-147": {
+          "coordinates": [
+               48.182787,
+               11.531007
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "Friedrich-Engels-Bogen 4": {
+          "coordinates": [
+               48.105893,
+               11.65786
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Mainburger Stra\u00dfe 62": {
+          "coordinates": [
+               48.110224,
+               11.519982
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Wichertstra\u00dfe 31": {
+          "coordinates": [
+               48.190488,
+               11.509881
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Fritz-Erler-Stra\u00dfe 32": {
+          "coordinates": [
+               48.097368,
+               11.646892
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Claudius-Keller-Stra\u00dfe 3a": {
+          "coordinates": [
+               48.116292,
+               11.602654
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Dar-es-Salaam-Stra\u00dfe 2": {
+          "coordinates": [
+               48.109836,
+               11.700158
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Baaderstra\u00dfe 71": {
+          "coordinates": [
+               48.128014,
+               11.574607
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Friedenstra\u00dfe 1": {
+          "coordinates": [
+               48.12449,
+               11.603021
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Hechtseestra\u00dfe 42": {
+          "coordinates": [
+               48.117266,
+               11.625997
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Levelingstra\u00dfe 8a": {
+          "coordinates": [
+               48.129867,
+               11.626225
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Kaiserh\u00f6lzlstra\u00dfe 16": {
+          "coordinates": [
+               48.207086,
+               11.504549
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Roritzerstra\u00dfe 14": {
+          "coordinates": [
+               48.108106,
+               11.628841
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "Spindlerplatz 14": {
+          "coordinates": [
+               48.090656,
+               11.513767
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Gy\u00dflingstra\u00dfe 64": {
+          "coordinates": [
+               48.165545,
+               11.609115
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Schusterbauerstra\u00dfe 5": {
+          "coordinates": [
+               48.137991,
+               11.681013
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Englschalkinger Stra\u00dfe 185": {
+          "coordinates": [
+               48.154053,
+               11.627717
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "W\u00fcrzstra\u00dfe 5": {
+          "coordinates": [
+               48.113984,
+               11.551115
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Felicitas-F\u00fcss-Stra\u00dfe 96": {
+          "coordinates": [
+               48.109995,
+               11.677672
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Ottostra\u00dfe 10": {
+          "coordinates": [
+               48.141856,
+               11.56891
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Nettelbeckstra\u00dfe 17": {
+          "coordinates": [
+               48.142682,
+               11.63579
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Alzeyer Stra\u00dfe 11": {
+          "coordinates": [
+               48.186714,
+               11.527212
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Berduxstra\u00dfe 51": {
+          "coordinates": [
+               48.152368,
+               11.481025
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Nibelungenstra\u00dfe 20": {
+          "coordinates": [
+               48.152873,
+               11.526194
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Floriansm\u00fchlstra\u00dfe 55": {
+          "coordinates": [
+               48.191025,
+               11.628112
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Edinburghplatz 25": {
+          "coordinates": [
+               48.133358,
+               11.684663
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Kafkastra\u00dfe 27": {
+          "coordinates": [
+               48.096571,
+               11.653955
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Irmgardstra\u00dfe 50": {
+          "coordinates": [
+               48.075703,
+               11.531199
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Tivolistra\u00dfe 4": {
+          "coordinates": [
+               48.150238,
+               11.596166
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Hanauer Stra\u00dfe 89": {
+          "coordinates": [
+               48.184406,
+               11.53085
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Obermoosstra\u00dfe 56": {
+          "coordinates": [
+               48.209237,
+               11.52178
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Praterinsel 4": {
+          "coordinates": [
+               48.136246,
+               11.589809
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Maxstadtstra\u00dfe 25": {
+          "coordinates": [
+               48.130064,
+               11.500342
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Dinkelsb\u00fchler Stra\u00dfe 32": {
+          "coordinates": [
+               48.149752,
+               11.427549
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Arnulfstra\u00dfe 21": {
+          "coordinates": [
+               48.142064,
+               11.549789
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Diefenbachstra\u00dfe 39": {
+          "coordinates": [
+               48.07798,
+               11.520309
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Hohenzollernstra\u00dfe 23": {
+          "coordinates": [
+               48.159874,
+               11.581254
+          ],
+          "volume": "l",
+          "dueDate": "medium"
+     },
+     "Thorner Stra\u00dfe 9": {
+          "coordinates": [
+               48.186854,
+               11.518984
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Moosacher Stra\u00dfe 80": {
+          "coordinates": [
+               48.188857,
+               11.546282
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Am Hedernfeld 44": {
+          "coordinates": [
+               48.120796,
+               11.468433
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Angerlohstra\u00dfe 91": {
+          "coordinates": [
+               48.191983,
+               11.483187
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Violenstra\u00dfe 9": {
+          "coordinates": [
+               48.126215,
+               11.487922
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Georg-Brauchle-Ring 15": {
+          "coordinates": [
+               48.176242,
+               11.541969
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Allescherstra\u00dfe 42d": {
+          "coordinates": [
+               48.086456,
+               11.521873
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Bodenseestra\u00dfe 124": {
+          "coordinates": [
+               48.144963,
+               11.436818
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Sankt Emmeram 3": {
+          "coordinates": [
+               48.172593,
+               11.624348
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Schliemannweg 23": {
+          "coordinates": [
+               48.206437,
+               11.573312
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Schuckertstra\u00dfe 5": {
+          "coordinates": [
+               48.099635,
+               11.518477
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Mathunistra\u00dfe 17": {
+          "coordinates": [
+               48.138448,
+               11.500295
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Hermann-K\u00f6hl-Stra\u00dfe 6": {
+          "coordinates": [
+               48.150769,
+               11.467436
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Anton-Ditt-Bogen 23": {
+          "coordinates": [
+               48.191962,
+               11.576536
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Dornbergstra\u00dfe 21": {
+          "coordinates": [
+               48.128902,
+               11.618186
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Roter-Turm-Platz 15": {
+          "coordinates": [
+               48.112731,
+               11.545574
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Moosacher Stra\u00dfe 90": {
+          "coordinates": [
+               48.187125,
+               11.543434
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Marchioninistra\u00dfe 15": {
+          "coordinates": [
+               48.110276,
+               11.467476
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Ungererstra\u00dfe 68": {
+          "coordinates": [
+               48.168072,
+               11.591911
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "M\u00fcnchhausenstra\u00dfe 21": {
+          "coordinates": [
+               48.164967,
+               11.481339
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Max-Bruch-Stra\u00dfe 2": {
+          "coordinates": [
+               48.207446,
+               11.601288
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Volkartstra\u00dfe 5": {
+          "coordinates": [
+               48.154551,
+               11.53112
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Lilienthalallee 40": {
+          "coordinates": [
+               48.197803,
+               11.612324
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Gr\u00e4fstra\u00dfe 91": {
+          "coordinates": [
+               48.142641,
+               11.464495
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Max-Diamand-Stra\u00dfe 16": {
+          "coordinates": [
+               48.191609,
+               11.568673
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Hanauer Stra\u00dfe 101": {
+          "coordinates": [
+               48.185849,
+               11.531773
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Sch\u00e4ftlarnstra\u00dfe 9": {
+          "coordinates": [
+               48.117913,
+               11.557891
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Marsstra\u00dfe 46": {
+          "coordinates": [
+               48.144898,
+               11.554002
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Ulrichsbergstra\u00dfe 5": {
+          "coordinates": [
+               48.127893,
+               11.616747
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "S\u00fcdparkallee 7": {
+          "coordinates": [
+               48.109617,
+               11.516384
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Hirschbergstra\u00dfe 22b": {
+          "coordinates": [
+               48.148854,
+               11.532149
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Maria-Probst-Stra\u00dfe 49": {
+          "coordinates": [
+               48.198032,
+               11.603209
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Birth\u00e4lmer Stra\u00dfe 14": {
+          "coordinates": [
+               48.127194,
+               11.662174
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Kachletstra\u00dfe 16": {
+          "coordinates": [
+               48.113946,
+               11.619982
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Gerhardstra\u00dfe 1": {
+          "coordinates": [
+               48.116446,
+               11.570023
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Ickstattstra\u00dfe 2": {
+          "coordinates": [
+               48.129974,
+               11.570328
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "Hans-Heiling-Stra\u00dfe 3a": {
+          "coordinates": [
+               48.160129,
+               11.637903
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Max-Beckmann-Stra\u00dfe 48": {
+          "coordinates": [
+               48.111157,
+               11.654335
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Thadd\u00e4us-Eck-Stra\u00dfe 46a": {
+          "coordinates": [
+               48.172005,
+               11.472117
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Muttenthalerstra\u00dfe 22": {
+          "coordinates": [
+               48.07392,
+               11.508747
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "Detmoldstra\u00dfe 27": {
+          "coordinates": [
+               48.191829,
+               11.557749
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Zur Deutschen Einheit 6": {
+          "coordinates": [
+               48.150187,
+               11.643743
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Streitbergstra\u00dfe 39": {
+          "coordinates": [
+               48.150628,
+               11.415655
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Wilhelm-Leibl-Stra\u00dfe 22": {
+          "coordinates": [
+               48.071047,
+               11.514078
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Denninger Stra\u00dfe 84": {
+          "coordinates": [
+               48.147791,
+               11.618885
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Connollystra\u00dfe 4": {
+          "coordinates": [
+               48.180315,
+               11.552222
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Kn\u00f6belstra\u00dfe 8a": {
+          "coordinates": [
+               48.136709,
+               11.58457
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Carl-Orff-Bogen 47": {
+          "coordinates": [
+               48.203311,
+               11.602246
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Zaubzerstra\u00dfe 31": {
+          "coordinates": [
+               48.139333,
+               11.612707
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Fachnerstra\u00dfe 50": {
+          "coordinates": [
+               48.13164,
+               11.509836
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Einsteinstra\u00dfe 127": {
+          "coordinates": [
+               48.136298,
+               11.608749
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "D\u00fclferstra\u00dfe 34": {
+          "coordinates": [
+               48.214451,
+               11.548952
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Kreittmayrstra\u00dfe 5": {
+          "coordinates": [
+               48.150223,
+               11.556405
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Waterloostra\u00dfe 26": {
+          "coordinates": [
+               48.079992,
+               11.496063
+          ],
+          "volume": "l",
+          "dueDate": "medium"
+     },
+     "Arnulfstra\u00dfe 127": {
+          "coordinates": [
+               48.146075,
+               11.528899
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Graf-Lehndorff-Stra\u00dfe 36": {
+          "coordinates": [
+               48.149243,
+               11.673571
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Balanstra\u00dfe 105": {
+          "coordinates": [
+               48.108014,
+               11.604526
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Rabenkopfstra\u00dfe 28": {
+          "coordinates": [
+               48.07819,
+               11.54834
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Ernst-Platz-Stra\u00dfe 50": {
+          "coordinates": [
+               48.177364,
+               11.509037
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Nymphenburger Stra\u00dfe 7": {
+          "coordinates": [
+               48.147325,
+               11.556803
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Berchemstra\u00dfe 78": {
+          "coordinates": [
+               48.129806,
+               11.50582
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Carola-Neher-Stra\u00dfe 40": {
+          "coordinates": [
+               48.092555,
+               11.532458
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Belgradstra\u00dfe 132": {
+          "coordinates": [
+               48.173919,
+               11.573123
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "M\u00fcnsinger Stra\u00dfe 44": {
+          "coordinates": [
+               48.091152,
+               11.517475
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Orleansstra\u00dfe 11b": {
+          "coordinates": [
+               48.124539,
+               11.598152
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Winzererstra\u00dfe 180": {
+          "coordinates": [
+               48.171539,
+               11.560722
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Hainbuchenstra\u00dfe 18c": {
+          "coordinates": [
+               48.192097,
+               11.551965
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "Tumblingerstra\u00dfe 21": {
+          "coordinates": [
+               48.125525,
+               11.557255
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Putzbrunner Stra\u00dfe 353": {
+          "coordinates": [
+               48.085057,
+               11.675654
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Sailerstra\u00dfe 25": {
+          "coordinates": [
+               48.174245,
+               11.564097
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Netzegaustra\u00dfe 8": {
+          "coordinates": [
+               48.118938,
+               11.508218
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Am Moosfeld 39": {
+          "coordinates": [
+               48.13257,
+               11.662331
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Herbergstra\u00dfe 20": {
+          "coordinates": [
+               48.217084,
+               11.534713
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Lerchenstra\u00dfe 7": {
+          "coordinates": [
+               48.201991,
+               11.542712
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Ortolfstra\u00dfe 39": {
+          "coordinates": [
+               48.166225,
+               11.467346
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "M\u00fchlangerstra\u00dfe 100": {
+          "coordinates": [
+               48.1712,
+               11.436862
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Grafinger Stra\u00dfe 46": {
+          "coordinates": [
+               48.12468,
+               11.613854
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Leisewitzstra\u00dfe 9": {
+          "coordinates": [
+               48.212219,
+               11.554867
+          ],
+          "volume": "l",
+          "dueDate": "medium"
+     },
+     "Im Grund 1": {
+          "coordinates": [
+               48.18858,
+               11.450456
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Reitmorstra\u00dfe 4": {
+          "coordinates": [
+               48.139316,
+               11.592103
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Adlzreiterstra\u00dfe 35": {
+          "coordinates": [
+               48.12499,
+               11.555776
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Meistersingerstra\u00dfe 146": {
+          "coordinates": [
+               48.157698,
+               11.639983
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Lazarettstra\u00dfe 36": {
+          "coordinates": [
+               48.153653,
+               11.549579
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Karl-Lipp-Stra\u00dfe 37": {
+          "coordinates": [
+               48.177482,
+               11.510054
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Steinseestra\u00dfe 16": {
+          "coordinates": [
+               48.11786,
+               11.622639
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Am Durchblick 23": {
+          "coordinates": [
+               48.159535,
+               11.477724
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Rudolf-Zenker-Stra\u00dfe 8": {
+          "coordinates": [
+               48.106463,
+               11.472269
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Wettersteinplatz 2": {
+          "coordinates": [
+               48.109449,
+               11.575656
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Am Mitterfeld 30b": {
+          "coordinates": [
+               48.12872,
+               11.676687
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Lerchenauer Stra\u00dfe 285": {
+          "coordinates": [
+               48.209478,
+               11.532164
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Justinus-Kerner-Stra\u00dfe 12": {
+          "coordinates": [
+               48.133353,
+               11.510562
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Budapester Stra\u00dfe 25": {
+          "coordinates": [
+               48.110323,
+               11.60637
+          ],
+          "volume": "l",
+          "dueDate": "medium"
+     },
+     "Thuillestra\u00dfe 62b": {
+          "coordinates": [
+               48.171777,
+               11.469868
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Franz-Marc-Stra\u00dfe 6": {
+          "coordinates": [
+               48.169969,
+               11.534528
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Fraunhoferstra\u00dfe 31": {
+          "coordinates": [
+               48.128932,
+               11.574789
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Am Birkicht 12a": {
+          "coordinates": [
+               48.107467,
+               11.696835
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Merseburger Stra\u00dfe 4a": {
+          "coordinates": [
+               48.1862,
+               11.520108
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Tegernseer Landstra\u00dfe 142": {
+          "coordinates": [
+               48.110774,
+               11.577583
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Ludlstra\u00dfe 64": {
+          "coordinates": [
+               48.125066,
+               11.490765
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Brieger Stra\u00dfe 6": {
+          "coordinates": [
+               48.179861,
+               11.49191
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Sintzenichstra\u00dfe 2b": {
+          "coordinates": [
+               48.071815,
+               11.52223
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Liesl-Karlstadt-Stra\u00dfe 9": {
+          "coordinates": [
+               48.084408,
+               11.493339
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Skabiosenstra\u00dfe 15": {
+          "coordinates": [
+               48.199291,
+               11.510033
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Allg\u00e4uer Stra\u00dfe 90": {
+          "coordinates": [
+               48.08115,
+               11.485717
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Praterinsel 3": {
+          "coordinates": [
+               48.136299,
+               11.590491
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Simonsfeldstra\u00dfe 3": {
+          "coordinates": [
+               48.181494,
+               11.479647
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Gotzinger Stra\u00dfe 54": {
+          "coordinates": [
+               48.118786,
+               11.550697
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Distlhofweg 3": {
+          "coordinates": [
+               48.10811,
+               11.535991
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Mitterfeldstra\u00dfe 24": {
+          "coordinates": [
+               48.137146,
+               11.483099
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "R\u00fcbezahlstra\u00dfe 20": {
+          "coordinates": [
+               48.081088,
+               11.668895
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Sollner Stra\u00dfe 34": {
+          "coordinates": [
+               48.079595,
+               11.525946
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Aubinger Stra\u00dfe 57": {
+          "coordinates": [
+               48.149657,
+               11.439258
+          ],
+          "volume": "l",
+          "dueDate": "medium"
+     },
+     "Z\u00f6llerstra\u00dfe 21": {
+          "coordinates": [
+               48.10218,
+               11.48614
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Keuslinstra\u00dfe 9": {
+          "coordinates": [
+               48.157613,
+               11.56388
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "Machtlfinger Stra\u00dfe 4": {
+          "coordinates": [
+               48.097113,
+               11.512105
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Rodachtalweg 4a": {
+          "coordinates": [
+               48.096173,
+               11.606342
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Ganghoferstra\u00dfe 10": {
+          "coordinates": [
+               48.137205,
+               11.540098
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Niederalteicher Stra\u00dfe 2": {
+          "coordinates": [
+               48.196734,
+               11.525371
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Zellstra\u00dfe 4": {
+          "coordinates": [
+               48.133913,
+               11.589565
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Garatshausener Stra\u00dfe 18": {
+          "coordinates": [
+               48.088838,
+               11.521397
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Untere Weidenstra\u00dfe 26": {
+          "coordinates": [
+               48.118281,
+               11.573136
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Richildenstra\u00dfe 5a": {
+          "coordinates": [
+               48.152842,
+               11.506564
+          ],
+          "volume": "l",
+          "dueDate": "medium"
+     },
+     "Max-Bill-Stra\u00dfe 63": {
+          "coordinates": [
+               48.186384,
+               11.599213
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Marlene-Dietrich-Stra\u00dfe 51": {
+          "coordinates": [
+               48.144395,
+               11.540438
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Lanzstra\u00dfe 1": {
+          "coordinates": [
+               48.134935,
+               11.497912
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "Neuschwansteinplatz 5": {
+          "coordinates": [
+               48.106015,
+               11.592214
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Uhlandstra\u00dfe 2": {
+          "coordinates": [
+               48.134498,
+               11.555423
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Nadistra\u00dfe 4": {
+          "coordinates": [
+               48.181956,
+               11.552119
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Ferchenbachstra\u00dfe 21": {
+          "coordinates": [
+               48.202382,
+               11.497604
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "Freisinger Landstra\u00dfe 153": {
+          "coordinates": [
+               48.206363,
+               11.624639
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Frankfurter Ring 255": {
+          "coordinates": [
+               48.186964,
+               11.609321
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Richildenstra\u00dfe 62": {
+          "coordinates": [
+               48.152901,
+               11.501999
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Gerst\u00e4ckerstra\u00dfe 82": {
+          "coordinates": [
+               48.09892,
+               11.675339
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Zornedinger Stra\u00dfe 9": {
+          "coordinates": [
+               48.117522,
+               11.61699
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Richelstra\u00dfe 17": {
+          "coordinates": [
+               48.145748,
+               11.527895
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "K\u00f6nigsplatz 1": {
+          "coordinates": [
+               48.144826,
+               11.565443
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Paulsdorfferstra\u00dfe 35": {
+          "coordinates": [
+               48.104708,
+               11.603258
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Trivastra\u00dfe 27": {
+          "coordinates": [
+               48.161702,
+               11.539772
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Schittgablerstra\u00dfe 22": {
+          "coordinates": [
+               48.191799,
+               11.544215
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Sommerstra\u00dfe 16": {
+          "coordinates": [
+               48.12136,
+               11.573098
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Dientzenhoferstra\u00dfe 65": {
+          "coordinates": [
+               48.205932,
+               11.576715
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Brienner Stra\u00dfe 26": {
+          "coordinates": [
+               48.144177,
+               11.570955
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Konrad-Dreher-Stra\u00dfe 31": {
+          "coordinates": [
+               48.128228,
+               11.490225
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Brunnerstra\u00dfe 41": {
+          "coordinates": [
+               48.172771,
+               11.567597
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Berberitzenstra\u00dfe 58": {
+          "coordinates": [
+               48.199017,
+               11.542984
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Am Knie 6": {
+          "coordinates": [
+               48.143559,
+               11.473362
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Schwanthalerstra\u00dfe 9": {
+          "coordinates": [
+               48.137398,
+               11.563127
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Byecherstra\u00dfe 6": {
+          "coordinates": [
+               48.134065,
+               11.487328
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Innere Wiener Stra\u00dfe 19": {
+          "coordinates": [
+               48.134021,
+               11.595555
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Detmoldstra\u00dfe 32": {
+          "coordinates": [
+               48.193528,
+               11.558126
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Lipowskystra\u00dfe 27": {
+          "coordinates": [
+               48.122902,
+               11.543182
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Storchenweg 43": {
+          "coordinates": [
+               48.193404,
+               11.484669
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Penckstra\u00dfe 12": {
+          "coordinates": [
+               48.216489,
+               11.535065
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Eulenspiegelstra\u00dfe 6": {
+          "coordinates": [
+               48.087827,
+               11.667363
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Gaiglstra\u00dfe 16": {
+          "coordinates": [
+               48.152215,
+               11.551163
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Sankt Emmeram 10": {
+          "coordinates": [
+               48.173218,
+               11.625159
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Windeckstra\u00dfe 48": {
+          "coordinates": [
+               48.11466,
+               11.487576
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Grasmeierstra\u00dfe 22": {
+          "coordinates": [
+               48.181227,
+               11.612374
+          ],
+          "volume": "l",
+          "dueDate": "medium"
+     },
+     "Leuchsstra\u00dfe 24": {
+          "coordinates": [
+               48.221132,
+               11.524341
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Fastlingerstra\u00dfe 5": {
+          "coordinates": [
+               48.186887,
+               11.452317
+          ],
+          "volume": "l",
+          "dueDate": "medium"
+     },
+     "Hans-Fitz-Weg 29": {
+          "coordinates": [
+               48.089352,
+               11.490802
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Maria-Eich-Stra\u00dfe 36": {
+          "coordinates": [
+               48.141091,
+               11.448588
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "Balanstra\u00dfe 74b": {
+          "coordinates": [
+               48.118187,
+               11.600855
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Ridlerstra\u00dfe 73": {
+          "coordinates": [
+               48.135902,
+               11.528548
+          ],
+          "volume": "l",
+          "dueDate": "medium"
+     },
+     "Hermann-Weinhauser-Stra\u00dfe 62": {
+          "coordinates": [
+               48.133381,
+               11.629675
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Korbinian-Beer-Stra\u00dfe 31": {
+          "coordinates": [
+               48.184986,
+               11.478507
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Wackersberger Stra\u00dfe 59": {
+          "coordinates": [
+               48.115869,
+               11.544387
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Heideckstra\u00dfe 37": {
+          "coordinates": [
+               48.160918,
+               11.538786
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Rollenhagenstra\u00dfe 52": {
+          "coordinates": [
+               48.083323,
+               11.676358
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "R\u00fcmannstra\u00dfe 100": {
+          "coordinates": [
+               48.176452,
+               11.583902
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Barer Stra\u00dfe 55": {
+          "coordinates": [
+               48.152315,
+               11.574099
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Hieronymusstra\u00dfe 15": {
+          "coordinates": [
+               48.149875,
+               11.451062
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Hella-von-Westarp-Stra\u00dfe 42a": {
+          "coordinates": [
+               48.131513,
+               11.676132
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Lechelstra\u00dfe 45": {
+          "coordinates": [
+               48.175004,
+               11.488113
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Ofterdingenstra\u00dfe 32": {
+          "coordinates": [
+               48.151781,
+               11.522732
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Ehrengutstra\u00dfe 8": {
+          "coordinates": [
+               48.121318,
+               11.558721
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Sankt-Veit-Stra\u00dfe 4": {
+          "coordinates": [
+               48.129869,
+               11.646751
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Volkartstra\u00dfe 2c": {
+          "coordinates": [
+               48.154399,
+               11.530383
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Portweg 1": {
+          "coordinates": [
+               48.202631,
+               11.597323
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Albert-Ro\u00dfhaupter-Stra\u00dfe 55": {
+          "coordinates": [
+               48.116021,
+               11.529567
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "B\u00e4rmannstra\u00dfe 34": {
+          "coordinates": [
+               48.155916,
+               11.478705
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Senftlstra\u00dfe 7": {
+          "coordinates": [
+               48.122988,
+               11.588485
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Oskar-Maria-Graf-Ring 34": {
+          "coordinates": [
+               48.097929,
+               11.660787
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Ottobrunner Stra\u00dfe 61": {
+          "coordinates": [
+               48.106333,
+               11.622129
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Freisinger Landstra\u00dfe 60": {
+          "coordinates": [
+               48.196318,
+               11.625027
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Rudbeckiastra\u00dfe 14": {
+          "coordinates": [
+               48.199444,
+               11.546022
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Romanstra\u00dfe 93": {
+          "coordinates": [
+               48.156687,
+               11.510664
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Buchloer Stra\u00dfe 13": {
+          "coordinates": [
+               48.079698,
+               11.481907
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Alte Heide 4": {
+          "coordinates": [
+               48.178476,
+               11.597092
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Am Langwieder Bach 95": {
+          "coordinates": [
+               48.173487,
+               11.419175
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Dr.-Ruder-Weg 12": {
+          "coordinates": [
+               48.10464,
+               11.484105
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Benediktenwandstra\u00dfe 8": {
+          "coordinates": [
+               48.080127,
+               11.547456
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Herzog-Heinrich-Stra\u00dfe 18": {
+          "coordinates": [
+               48.13074,
+               11.555785
+          ],
+          "volume": "s",
+          "dueDate": "late"
+     },
+     "Scharfreiterstra\u00dfe 2b": {
+          "coordinates": [
+               48.104078,
+               11.595203
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Brunnerstra\u00dfe 45": {
+          "coordinates": [
+               48.173104,
+               11.567597
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Am Moosfeld 3": {
+          "coordinates": [
+               48.135138,
+               11.655877
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Hopfenstra\u00dfe 7": {
+          "coordinates": [
+               48.143649,
+               11.554648
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Maria-Ward-Stra\u00dfe 43": {
+          "coordinates": [
+               48.159365,
+               11.499488
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Auf den Schrederwiesen 40": {
+          "coordinates": [
+               48.202921,
+               11.495039
+          ],
+          "volume": "m",
+          "dueDate": "early"
+     },
+     "Siegfriedstra\u00dfe 22": {
+          "coordinates": [
+               48.164517,
+               11.583584
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Wei\u00dfenseestra\u00dfe 116": {
+          "coordinates": [
+               48.108551,
+               11.58197
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Zschokkestra\u00dfe 47": {
+          "coordinates": [
+               48.135011,
+               11.513642
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Leifstra\u00dfe 7": {
+          "coordinates": [
+               48.093791,
+               11.595756
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Werner-Heisenberg-Allee 10": {
+          "coordinates": [
+               48.208587,
+               11.621219
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Marbachstra\u00dfe 11": {
+          "coordinates": [
+               48.114719,
+               11.535616
+          ],
+          "volume": "m",
+          "dueDate": "late"
+     },
+     "Germeringer Weg 250": {
+          "coordinates": [
+               48.153805,
+               11.380829
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Belfortstra\u00dfe 6": {
+          "coordinates": [
+               48.129531,
+               11.603505
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Landfriedstra\u00dfe 9": {
+          "coordinates": [
+               48.105254,
+               11.578498
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Stuntzstra\u00dfe 22": {
+          "coordinates": [
+               48.14181,
+               11.619735
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Sankt-Cajetan-Stra\u00dfe 14": {
+          "coordinates": [
+               48.121771,
+               11.600292
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Adams-Lehmann-Stra\u00dfe 95": {
+          "coordinates": [
+               48.163393,
+               11.559295
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Thalkirchner Stra\u00dfe 78a": {
+          "coordinates": [
+               48.126331,
+               11.561879
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "Mondscheinweg 37": {
+          "coordinates": [
+               48.191609,
+               11.495678
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Truderinger Stra\u00dfe 13": {
+          "coordinates": [
+               48.136828,
+               11.622596
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Hohenaschauer Stra\u00dfe 106": {
+          "coordinates": [
+               48.109935,
+               11.609168
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Gr\u00fcntal 28": {
+          "coordinates": [
+               48.168005,
+               11.621463
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Bajuwarenstra\u00dfe 3": {
+          "coordinates": [
+               48.1133,
+               11.650602
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Sedanstra\u00dfe 14": {
+          "coordinates": [
+               48.130315,
+               11.597648
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Siegenburger Stra\u00dfe 51": {
+          "coordinates": [
+               48.124499,
+               11.522381
+          ],
+          "volume": "xs",
+          "dueDate": "medium"
+     },
+     "Baldurstra\u00dfe 27": {
+          "coordinates": [
+               48.168998,
+               11.528187
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     },
+     "Asamstra\u00dfe 1": {
+          "coordinates": [
+               48.125532,
+               11.578859
+          ],
+          "volume": "xs",
+          "dueDate": "late"
+     },
+     "Maxhofstra\u00dfe 37": {
+          "coordinates": [
+               48.085,
+               11.476047
+          ],
+          "volume": "m",
+          "dueDate": "medium"
+     },
+     "Anglerstra\u00dfe 3": {
+          "coordinates": [
+               48.134365,
+               11.535289
+          ],
+          "volume": "xs",
+          "dueDate": "early"
+     },
+     "Blutenburgstra\u00dfe 104": {
+          "coordinates": [
+               48.150151,
+               11.538784
+          ],
+          "volume": "s",
+          "dueDate": "early"
+     },
+     "Damaschkestra\u00dfe 76": {
+          "coordinates": [
+               48.122664,
+               11.657182
+          ],
+          "volume": "l",
+          "dueDate": "early"
+     },
+     "Atelierstra\u00dfe 16": {
+          "coordinates": [
+               48.124739,
+               11.606549
+          ],
+          "volume": "s",
+          "dueDate": "medium"
+     },
+     "Fasangartenstra\u00dfe 54": {
+          "coordinates": [
+               48.094192,
+               11.61921
+          ],
+          "volume": "l",
+          "dueDate": "late"
+     }
+}

@@ -1,0 +1,58 @@
+{
+     "Service_1": {
+          "Starting CDC": "CDC 1",
+          "Satellite_sequence": [
+               "Satellite_1",
+               "Satellite_2"
+          ],
+          "line_based": true
+     },
+     "Service_2": {
+          "Starting CDC": "CDC 1",
+          "Satellite_sequence": [
+               "Satellite_2",
+               "Satellite_1"
+          ],
+          "line_based": false
+     },
+     "Service_3": {
+          "Starting CDC": "CDC 1",
+          "Satellite_sequence": [
+               "Satellite_2"
+          ],
+          "line_based": false
+     },
+     "Service_4": {
+          "Starting CDC": "CDC 1",
+          "Satellite_sequence": [
+               "Satellite_1"
+          ],
+          "line_based": false
+     },
+     "Service_5": {
+          "Starting CDC": "CDC 2",
+          "Satellite_sequence": [
+               "Satellite_3",
+               "Satellite_4"
+          ],
+          "line_based": true
+     },
+     "Service_6": {
+          "Starting CDC": "CDC 2",
+          "Satellite_sequence": [
+               "Satellite_4",
+               "Satellite_2",
+               "Satellite_1",
+               "Satellite_3"
+          ],
+          "line_based": true
+     },
+     "Service_7": {
+          "Starting CDC": "CDC 2",
+          "Satellite_sequence": [
+               "Satellite_3",
+               "Satellite_2"
+          ],
+          "line_based": true
+     }
+}

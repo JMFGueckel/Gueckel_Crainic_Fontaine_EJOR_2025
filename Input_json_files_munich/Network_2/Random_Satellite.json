@@ -1,0 +1,72 @@
+{
+     "Satellite_Trudering": {
+          "coordinates": [
+               48.126733,
+               11.663550
+          ],
+          "region": 1,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "small",
+          "line_based": true
+     },
+     "Satellite_Heßstraße 130": {
+          "coordinates": [
+               48.157334,
+               11.554040
+          ],
+          "region": 1,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "large",
+          "line_based": false
+     },
+     "Satellite_Mittersendling": {
+          "coordinates": [
+               48.107609,
+               11.536492
+          ],
+          "region": 2,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "medium",
+          "line_based": true
+     },
+     "Satellite_Petuelring 92": {
+          "coordinates": [
+               48.178625,
+               11.572169
+          ],
+          "region": 2,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "medium",
+          "line_based": false
+     },
+     "München Pasing": {
+          "coordinates": [
+               48.150414,
+               11.462407
+          ],
+          "region": 2,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "medium",
+          "line_based": true
+     },
+     "Satellite_Alexandrastraße 2": {
+          "coordinates": [
+               48.142039,
+               11.589297
+          ],
+          "region": 2,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "medium",
+          "line_based": false
+     }
+
+}
+
+
+
+
+
+
+
+
+

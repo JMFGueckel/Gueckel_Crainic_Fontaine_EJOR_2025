@@ -1,0 +1,42 @@
+{
+     "Satellite_1": {
+          "coordinates": [
+               1.5,
+               1
+          ],
+          "region": 1,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "small",
+          "line_based": true
+     },
+     "Satellite_2": {
+          "coordinates": [
+               1.5,
+               3.5
+          ],
+          "region": 1,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "large",
+          "line_based": true
+     },
+     "Satellite_3": {
+          "coordinates": [
+               3.5,
+               1.5
+          ],
+          "region": 2,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "medium",
+          "line_based": true
+     },
+     "Satellite_4": {
+          "coordinates": [
+               4,
+               3
+          ],
+          "region": 2,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "medium",
+          "line_based": true
+     }
+}

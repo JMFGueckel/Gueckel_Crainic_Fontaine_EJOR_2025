@@ -1,0 +1,51 @@
+{
+     "Satellite_Trudering": {
+          "coordinates": [
+               48.126733,
+               11.663550
+          ],
+          "region": 1,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "small",
+          "line_based": true
+     },
+     "Satellite_München Ost": {
+          "coordinates": [
+               48.127451,
+               11.607081
+          ],
+          "region": 1,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "large",
+          "line_based": true
+     },
+     "Tübinger Str. 2": {
+          "coordinates": [
+               48.133130,
+               11.523546
+          ],
+          "region": 2,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "medium",
+          "line_based": false
+     },
+     "Satellite_Petuelring 92": {
+          "coordinates": [
+               48.178625,
+               11.572169
+          ],
+          "region": 2,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "small",
+          "line_based": false
+     }
+}
+
+
+
+
+
+
+
+
+

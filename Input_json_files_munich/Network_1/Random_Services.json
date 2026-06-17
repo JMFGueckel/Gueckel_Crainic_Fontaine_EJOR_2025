@@ -1,0 +1,65 @@
+{
+    "Service_1": {
+        "Starting CDC": "CDC_Gronsdorf",
+        "Satellite_sequence": [
+            "Satellite_Trudering", "Satellite_München Ost"
+        ],
+        "line_based": true
+    },
+    "Service_2" : {
+        "Starting CDC": "CDC_Gronsdorf",
+        "Satellite_sequence": ["Satellite_Trudering"],
+        "line_based" : true
+    },
+    "Service_3" : {
+        "Starting CDC": "CDC_Gronsdorf",
+        "Satellite_sequence": ["Satellite_München Ost"],
+        "line_based" : true
+    },
+    "Service_4" : {
+        "Starting CDC": "CDC_Gronsdorf",
+        "Satellite_sequence": ["Satellite_Trudering", "Satellite_Petuelring 92"],
+        "line_based" : false
+    },
+    "Service_5" : {
+        "Starting CDC": "CDC_Gronsdorf",
+        "Satellite_sequence": ["Satellite_Trudering","Satellite_München Ost","Satellite_Petuelring 92"],
+        "line_based" : false
+    },
+    "Service_6" : {
+        "Starting CDC": "CDC_Langwied",
+        "Satellite_sequence": ["Tübinger Str. 2","Satellite_München Ost","Satellite_Trudering"],
+        "line_based" : false
+    },
+    "Service_7" : {
+        "Starting CDC": "CDC_Langwied",
+        "Satellite_sequence": ["Satellite_Petuelring 92","Tübinger Str. 2"],
+        "line_based" : false
+    },
+    "Service_8" : {
+        "Starting CDC": "CDC_Langwied",
+        "Satellite_sequence": ["Tübinger Str. 2","Satellite_Petuelring 92"],
+        "line_based" : false
+    },
+    "Service_9" : {
+        "Starting CDC": "CDC_Langwied",
+        "Satellite_sequence": ["Tübinger Str. 2", "Satellite_München Ost"],
+        "line_based" : false
+    },
+    "Service_10" : {
+        "Starting CDC": "CDC_Langwied",
+        "Satellite_sequence": ["Tübinger Str. 2"],
+        "line_based" : false
+    },
+    "Service_11" : {
+        "Starting CDC": "CDC_Langwied",
+        "Satellite_sequence": ["Satellite_München Ost"],
+        "line_based" : false
+    },
+    "Service_12" : {
+        "Starting CDC": "CDC_Langwied",
+        "Satellite_sequence": ["Satellite_Petuelring 92", "Satellite_München Ost", "Satellite_Trudering","Tübinger Str. 2"],
+        "line_based" : false
+    }
+
+}

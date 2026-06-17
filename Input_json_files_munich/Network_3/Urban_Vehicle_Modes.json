@@ -1,0 +1,14 @@
+{
+     "Truck": {
+          "Types": [
+               "Small Truck",
+               "Large Truck"
+          ]
+     },
+     "Tram": {
+          "Types": [
+               "Passenger Tram",
+               "Freight Tram"
+          ]
+     }
+}

@@ -1,0 +1,141 @@
+{
+     "Service_1": {
+          "Starting CDC": "Gronsdorf",
+          "Satellite_sequence": [
+               "Satellite_Trudering",
+               "Satellite_Mittersendling"
+          ],
+          "line_based": true
+     },
+     "Service_2": {
+          "Starting CDC": "Gronsdorf",
+          "Satellite_sequence": [
+               "Satellite_Mittersendling",
+               "Satellite_Trudering"
+          ],
+          "line_based": true
+     },
+     "Service_3": {
+          "Starting CDC": "Gronsdorf",
+          "Satellite_sequence": [
+               "Satellite_Trudering"
+          ],
+          "line_based": true
+     },
+     "Service_4": {
+          "Starting CDC": "Gronsdorf",
+          "Satellite_sequence": [
+               "Satellite_Mittersendling"
+          ],
+          "line_based": true
+     },
+     "Service_5": {
+          "Starting CDC": "Gronsdorf",
+          "Satellite_sequence": [
+               "Satellite_Trudering",
+               "Satellite_Alexandrastraße 2",
+               "Satellite_Mittersendling"
+          ],
+          "line_based": false
+     },
+     "Service_6": {
+          "Starting CDC": "Langwied",
+          "Satellite_sequence": [
+               "München Pasing",
+               "Satellite_Mittersendling"
+          ],
+          "line_based": true
+     },
+     "Service_7": {
+          "Starting CDC": "Langwied",
+          "Satellite_sequence": [
+               "Satellite_Mittersendling",
+               "München Pasing"
+          ],
+          "line_based": true
+     },
+     "Service_8": {
+          "Starting CDC": "Langwied",
+          "Satellite_sequence": [
+               "München Pasing",
+               "Satellite_Heßstraße 130",
+               "Satellite_Petuelring 92",
+               "Satellite_Alexandrastraße 2"
+          ],
+          "line_based": false
+     },
+     "Service_9": {
+          "Starting CDC": "Langwied",
+          "Satellite_sequence": [
+               "München Pasing",
+               "Satellite_Heßstraße 130",
+               "Satellite_Petuelring 92"
+          ],
+          "line_based": false
+     },
+     "Service_10": {
+          "Starting CDC": "Langwied",
+          "Satellite_sequence": [
+               "München Pasing",
+               "Satellite_Heßstraße 130"
+          ],
+          "line_based": false
+     },
+     "Service_11": {
+          "Starting CDC": "Langwied",
+          "Satellite_sequence": [
+               "Satellite_Heßstraße 130",
+               "München Pasing"
+          ],
+          "line_based": false
+     },
+     "Service_12": {
+          "Starting CDC": "St2350 187",
+          "Satellite_sequence": [
+               "Satellite_Petuelring 92",
+               "Satellite_Heßstraße 130",
+               "Satellite_Alexandrastraße 2"
+
+          ],
+          "line_based": false
+     },
+     "Service_13": {
+          "Starting CDC": "St2350 187",
+          "Satellite_sequence": [
+               "Satellite_Petuelring 92",
+               "Satellite_Heßstraße 130"
+          ],
+          "line_based": false
+     },
+     "Service_14": {
+          "Starting CDC": "St2350 187",
+          "Satellite_sequence": [
+               "Satellite_Alexandrastraße 2",
+               "Satellite_Heßstraße 130",
+               "Satellite_Petuelring 92"
+          ],
+          "line_based": false
+     },
+     "Service_15": {
+          "Starting CDC": "St2350 187",
+          "Satellite_sequence": [
+               "Satellite_Heßstraße 130",
+               "Satellite_Alexandrastraße 2"
+          ],
+          "line_based": false
+     },
+     "Service_16": {
+          "Starting CDC": "Langwied",
+          "Satellite_sequence": [
+               "München Pasing"
+          ],
+          "line_based": true
+     },
+     "Service_17": {
+          "Starting CDC": "Langwied",
+          "Satellite_sequence": [
+               "Satellite_Mittersendling"
+          ],
+          "line_based": true
+     }
+}

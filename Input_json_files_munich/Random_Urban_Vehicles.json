@@ -1,0 +1,30 @@
+{
+     "Large Truck": {
+          "mode": "Truck",
+          "speed": "slow",
+          "capacity": "large",
+          "operatingCost": "large",
+          "line_based": false
+     },
+     "Small Truck": {
+          "mode": "Truck",
+          "speed": "fast",
+          "capacity": "medium",
+          "operatingCost": "medium",
+          "line_based": false
+     },
+     "Passenger Tram": {
+          "mode": "Tram",
+          "speed": "medium",
+          "capacity": "small",
+          "operatingCost": "small",
+          "line_based": true
+     },
+     "Freight Tram": {
+          "mode": "Tram",
+          "speed": "medium",
+          "capacity": "large",
+          "operatingCost": "large",
+          "line_based": true
+     }
+}

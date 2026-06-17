@@ -1,0 +1,51 @@
+{
+     "satellite_Trudering": {
+          "coordinates": [
+               48.126733,
+               11.663550
+          ],
+          "region": 1,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "small",
+          "line_based": true
+     },
+     "Satellite_München Ost": {
+          "coordinates": [
+               48.127451,
+               11.607081
+          ],
+          "region": 1,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "large",
+          "line_based": true
+     },
+     "Satellite_Mittersendling": {
+          "coordinates": [
+               48.107609,
+               11.536492
+          ],
+          "region": 2,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "medium",
+          "line_based": true
+     },
+     "Satellite_Petuelring 92": {
+          "coordinates": [
+               48.178625,
+               11.572169
+          ],
+          "region": 2,
+          "maxNumUrbanVehicle": 2,
+          "satelliteSize": "medium",
+          "line_based": false
+     }
+}
+
+
+
+
+
+
+
+
+
